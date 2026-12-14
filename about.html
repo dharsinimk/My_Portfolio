@@ -23,40 +23,42 @@
         </ul>
       </div>
     </nav>
-    <main>
-      <div class="hero">
-        <div class="main">
-          <span class="one">Get to know me</span>
-          <h1 class="heading">About me</h1>
-          <span style="color: #7c3aed">Passion Meets Technology</span>
-        </div>
-        <div class="hero1">
-          <div class="main1">
-            <div class="main3">
-              <img src="Gemini_Generated_Image_u1286su1286su128.png" />
-            </div>
-            <div class="main2">
-              <p>
-                <i
-                  >"Building Digital Experiences that combines asethetic desgin
-                  with robust functionality"</i
-                >
-              </p>
-              <p class="four">
-                I am Manicka Dharsini, a passionate developer and UI-focused
-                creator who enjoys turning ideas into clean, responsive, and
-                user-friendly digital solutions. With a strong foundation in
-                HTML, CSS, JavaScript, and modern application development, I
-                love crafting interfaces that look sharp and work smoothly
-                across devices.
-              </p>
-              <p class="five"><b>Location</b>:Tirunelveli</p>
-              <p><b>Education</b>:MCA/Computer Science</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </main>
+   <main>
+    <div class="hero">
+    <div class="main--one">
+      <p id="para">Get to know </p>
+      <h1>About Me</h1>
+    
+    </div>
+    <div class="main--two">
+      <img src="Gemini_Generated_Image_u1286su1286su128.png ">
+      <p id="para1">I am Manicka Dharsini, a Passionate Developer ,who enjoys <br>turing idea into clean,responsive and user user-friendly digital<br> solution</p>
+    </div>
+    <div class="main--three">
+      <table border="1">
+       <tr>
+        <th>Degree</th>
+       <th>Institution</th>
+       <th>Year</th>
+       <th>CGPA</th>
+       </tr>
+<tr>
+  <td>B.sc Computer Science</td>
+  <td>Rani Anna Government Arts and Science College For Women</td>
+  <td>2023-2025</td>
+  <td>7.9</td>
+</tr>
+<tr>
+  <td>MCA</td>
+  <td>Sarah Tucker College For Women</td>
+  <td>2025-2027</td>
+  <td>Purusing</td>
+</tr>
+      </table>
+    </div>
+    </div>
+   </main>
+              
   </body>
 </html>
 <style>
@@ -91,61 +93,59 @@
     color: #7c3aed;
     cursor: pointer;
   }
-  .hero {
-    background: linear-gradient(#090d16, #0f172a);
-    min-height: 90vh;
-    color: white;
 
-    box-sizing: border-box;
+  .hero{
+    
+    background: linear-gradient(#090d16, #0f172a);
+    min-height: 85vh;
+    padding:20px;
+  }
+  .main--one{
+    color:white;
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
+    align-items:center;
+    justify-content:start;
   }
-  .one {
-    width: 160px;
-    height: 30px;
+  #para{
+    width:100px;
+    padding:5px;
+    border-radius: 40px;
     background: linear-gradient(90deg, #7c3aed, #06b6d4);
-    border-radius: 12px;
+    border:1px solid white;
+  }
+  .main--two{
     display: flex;
-    align-items: center;
-    justify-content: center;
+   align-items: center;
+   gap:30px;
+   padding-top: 20px;
+   flex-direction: row;
+  justify-content: center;
   }
-  .heading {
-    font-weight: bolder;
-    font-size: 50px;
-    padding-right: 50px;
-  }
-  .main1 {
-    width: 700px;
-    height: 350px;
-    background-color: rgba(255, 255, 255, 0.12);
-    border-radius: 30px;
-    margin-top: 10px;
-    padding: 10px 20px;
-    display: flex;
-    justify-content: space-between;
-    gap: 40px;
-  }
-  .main1 img {
-    width: 250px;
-    height: 330px;
-    border-radius: 30px;
-    border: 2px solid white;
-  }
-  .hero1 {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-  .main2 p {
-    text-align: justify;
-  }
-  .four {
-    padding-top: 20px;
-    font-weight: 400;
-  }
-  .five {
-    padding-top: 20px;
-  }
-</style>
+.main--two img{
+   width:300px;
+   height:250px;
+   border:1px solid white;
+   border-radius: 20px;
+}
+#para1{
+  color:white;
+  padding-top:30px;
+}
+.main--three{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+ 
+}
+.main--three table{
+  color:white;
+  height:200px;
+  width:1000px;
+ 
+}
+
+.main--three th{
+  background-color: rgba(255,255,255,0.12);
+}
+ </style>
